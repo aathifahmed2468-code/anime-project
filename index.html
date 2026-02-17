@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Cards</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 40px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 30%;
+            min-width: 250px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+        }
+
+        .image-wrapper {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .card:hover .image {
+            transform: scale(1.1);
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            margin-top: 15px;
+            padding: 10px;
+            background: orange;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: darkorange;
+        }
+
+        @media (max-width: 900px) {
+            .card {
+                width: 45%;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                width: 90%;
+            }
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Straw Hat Crew</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="image-wrapper">
+                <img src="image/luffy.jpg" class="image" alt="Luffy">
+            </div>
+            <h2>Luffy</h2>
+            <p>Captain of the Straw Hat Pirates.</p>
+            <a href="https://en.wikipedia.org/wiki/Monkey_D._Luffy" target="_blank" class="btn">
+                View Profile
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="image-wrapper">
+                <img src="image/zoro.jpg" class="image" alt="Zoro">
+            </div>
+            <h2>Zoro</h2>
+            <p>Swordsman of the crew.</p>
+            <a href="https://en.wikipedia.org/wiki/Roronoa_Zoro" target="_blank" class="btn">
+                View Profile
+            </a>
+        </div>
+
+        <div class="card">
+            <div class="image-wrapper">
+                <img src="image/sanji.jpg" class="image" alt="Sanji">
+            </div>
+            <h2>Sanji</h2>
+            <p>Cook of the crew.</p>
+            <a href="https://en.wikipedia.org/wiki/Sanji_(One_Piece)" target="_blank" class="btn">
+                View Profile
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
